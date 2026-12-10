@@ -23,3 +23,10 @@ Sample Input:
 Sample Output:
 123
 """
+
+if __name__ == '__main__':
+    n = int(input().strip())
+
+    # Print numbers from 1 to n without spaces
+    for i in range(1, n + 1):
+        print(i, end='')

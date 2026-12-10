@@ -1,7 +1,7 @@
 """
 ========================================================
 Platform       : HackerRank
-Problem        : Write a Function
+Problem        : Write a Function 
 Category       : Python - Introduction
 Difficulty     : Easy
 Language       : Python 3

@@ -1,4 +1,3 @@
-
 """
 Problem: Find the Runner-Up Score!
 Platform: HackerRank

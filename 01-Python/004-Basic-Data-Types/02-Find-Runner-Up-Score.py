@@ -38,6 +38,19 @@ if __name__ == '__main__':
     n = int(input())
     arr = map(int, input().split())
 
+    # Convert map object into a list
+    arr = list(arr)
+
+    # Remove duplicate scores
+    arr = list(set(arr))
+
+    # Sort scores in descending order
+    arr.sort(reverse=True)
+
+    # Print the second-highest distinct score
+    print(arr[1])
+
+
     
 
 

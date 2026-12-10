@@ -30,3 +30,4 @@ if __name__ == '__main__':
     # Print numbers from 1 to n without spaces
     for i in range(1, n + 1):
         print(i, end='')
+        

@@ -1,4 +1,4 @@
-"""
+""""
 Problem: List Comprehensions
 Platform: HackerRank
 Domain: Python - Basic Data Types
@@ -25,7 +25,7 @@ Sample Input:
 1
 2
 3
-"""
+""""
 if __name__ == '__main__':
     x = int(input())
     y = int(input())

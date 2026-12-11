@@ -17,4 +17,11 @@ Input Format:
 The first line contains an integer N,
 the number of students.
 
+The next 2N lines describe each student:
+- First line contains the student's name.
+- Second line contains the student's grade.
+
+Constraints:
+2 <= N <= 5
+
 

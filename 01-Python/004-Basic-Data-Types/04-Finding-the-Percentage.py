@@ -54,6 +54,8 @@ if __name__ == '__main__':
 total = sum(student_marks[query_name])
     
 average = total / len(student_marks[query_name])
+
+print(f"{average:.2f}")
     
 
     

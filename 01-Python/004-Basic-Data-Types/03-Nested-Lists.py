@@ -63,6 +63,9 @@ if __name__ == '__main__':
         name for name, score in records
         if score == second_lowest
     )
+
+    or name in names:
+        print(name)
     
 
 

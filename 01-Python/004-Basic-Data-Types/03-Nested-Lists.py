@@ -64,7 +64,7 @@ if __name__ == '__main__':
         if score == second_lowest
     )
 
-    or name in names:
+    for name in names:
         print(name)
     
 

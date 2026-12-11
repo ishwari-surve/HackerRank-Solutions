@@ -1,3 +1,4 @@
+
 """
 Problem: Finding the Percentage
 Platform: HackerRank
@@ -20,3 +21,12 @@ The next n lines contain the student's name
 and marks separated by spaces.
 
 The final line contains query_name.
+
+Constraints:
+2 <= n <= 10
+0 <= marks[i] <= 100
+Length of marks arrays = 3
+
+Output Format:
+Print the average marks of the queried student,
+correct to 2 decimal places.

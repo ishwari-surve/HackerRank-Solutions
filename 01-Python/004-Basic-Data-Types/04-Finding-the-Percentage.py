@@ -1,4 +1,3 @@
-
 """
 Problem: Finding the Percentage
 Platform: HackerRank

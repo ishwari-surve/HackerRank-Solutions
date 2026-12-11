@@ -55,5 +55,8 @@ if __name__ == '__main__':
         name = input()
         score = float(input())
         records.append([name,score])
+    grades = sorted(set(score for name,score in records))
+    
+    second_lowest = grades[1]
 
 

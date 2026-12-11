@@ -11,3 +11,12 @@ Calculate the average marks of the student whose
 name is provided as query_name.
 
 Display the average correct to 2 decimal places.
+
+Input Format:
+The first line contains an integer n,
+the number of students.
+
+The next n lines contain the student's name
+and marks separated by spaces.
+
+The final line contains query_name.

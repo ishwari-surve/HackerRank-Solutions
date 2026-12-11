@@ -24,4 +24,29 @@ The next 2N lines describe each student:
 Constraints:
 2 <= N <= 5
 
+There will always be one or more students
+having the second-lowest grade.
+
+Output Format:
+Print the names of students having the
+second-lowest grade in alphabetical order.
+
+Sample Input:
+5
+Harry
+37.21
+Berry
+37.21
+Tina
+37.2
+Akriti
+41
+Harsh
+39
+
+Sample Output:
+Berry
+Harry
+"""
+
 

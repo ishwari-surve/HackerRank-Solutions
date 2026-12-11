@@ -1,4 +1,3 @@
-
 """
 Problem: Nested Lists
 Platform: HackerRank

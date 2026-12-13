@@ -60,4 +60,7 @@ if __name__ == '__main__':
         elif command[0] == 'print':
             print(my_list)
 
+        elif command[0] == 'remove':
+            my_list.remove(int(command[1]))
+
 

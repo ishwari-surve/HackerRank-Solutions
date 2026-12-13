@@ -46,7 +46,6 @@ Sample Output:
 [1, 5, 9, 10]
 [9, 5, 1]
 """
-
 if __name__ == '__main__':
     my_list = []
     N = int(input())

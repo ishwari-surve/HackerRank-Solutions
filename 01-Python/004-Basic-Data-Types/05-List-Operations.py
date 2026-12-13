@@ -22,3 +22,7 @@ The first line contains an integer N,
 the number of commands.
 
 The next N lines contain one command each.
+
+Output Format:
+For every print command, print the list
+on a new line.

@@ -1,3 +1,4 @@
+
 """
 Problem: Lists
 Platform: HackerRank
@@ -19,3 +20,5 @@ Commands:
 Input Format:
 The first line contains an integer N,
 the number of commands.
+
+The next N lines contain one command each.

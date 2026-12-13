@@ -57,4 +57,7 @@ if __name__ == '__main__':
         if command[0] == 'insert':
             my_list.insert(int(command[1]),int(command[2]))
 
+        elif command[0] == 'print':
+            print(my_list)
+
 

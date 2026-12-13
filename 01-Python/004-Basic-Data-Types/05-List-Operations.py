@@ -73,6 +73,6 @@ if __name__ == '__main__':
             my_list.pop()
             
         elif command[0] == 'reverse':
-            my_list.reverse(
+            my_list.reverse()
 
 

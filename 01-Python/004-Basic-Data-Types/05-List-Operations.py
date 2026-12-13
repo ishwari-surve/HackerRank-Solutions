@@ -15,3 +15,7 @@ Commands:
 5. sort: Sort the list.
 6. pop: Remove the last element.
 7. reverse: Reverse the list.
+
+Input Format:
+The first line contains an integer N,
+the number of commands.

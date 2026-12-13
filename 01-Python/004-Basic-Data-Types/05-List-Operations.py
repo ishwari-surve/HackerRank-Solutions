@@ -63,4 +63,16 @@ if __name__ == '__main__':
         elif command[0] == 'remove':
             my_list.remove(int(command[1]))
 
+        elif command[0] == 'append':
+            my_list.append(int(command[1]))
+            
+        elif command[0] == 'sort':
+            my_list.sort()
+            
+        elif command[0] == 'pop':
+            my_list.pop()
+            
+        elif command[0] == 'reverse':
+            my_list.reverse(
+
 

@@ -1,4 +1,3 @@
-
 """
 Problem: Lists
 Platform: HackerRank

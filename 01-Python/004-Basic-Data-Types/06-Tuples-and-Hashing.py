@@ -17,3 +17,11 @@ The second line contains n space-separated integers.
 
 Output Format:
 Print the result of hash(t).
+
+Sample Input:
+2
+1 2
+
+Sample Output:
+3713081631934410656
+"""

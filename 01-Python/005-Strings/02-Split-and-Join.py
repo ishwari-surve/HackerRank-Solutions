@@ -12,3 +12,7 @@ using a hyphen.
 Input Format:
 The input contains a single line consisting
 of space-separated words.
+
+Output Format:
+Print the resulting string after joining
+the words using hyphens.

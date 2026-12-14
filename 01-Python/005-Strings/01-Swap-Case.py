@@ -1,4 +1,3 @@
-
 """
 Problem: Swap Case
 Platform: HackerRank

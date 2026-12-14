@@ -16,3 +16,10 @@ of space-separated words.
 Output Format:
 Print the resulting string after joining
 the words using hyphens.
+
+Sample Input:
+this is a string
+
+Sample Output:
+this-is-a-string
+"""

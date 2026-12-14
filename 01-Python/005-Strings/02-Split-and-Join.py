@@ -1,4 +1,3 @@
-
 """
 Problem: String Split and Join
 Platform: HackerRank

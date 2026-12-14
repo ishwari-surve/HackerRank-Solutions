@@ -14,3 +14,6 @@ Calculate and print the hash value of the tuple.
 Input Format:
 The first line contains an integer n.
 The second line contains n space-separated integers.
+
+Output Format:
+Print the result of hash(t).

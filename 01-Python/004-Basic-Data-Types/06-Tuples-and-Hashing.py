@@ -1,4 +1,3 @@
-
 """
 Problem: Tuples
 Platform: HackerRank

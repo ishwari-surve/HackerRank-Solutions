@@ -1,3 +1,4 @@
+
 """
 Problem: Tuples
 Platform: HackerRank
@@ -25,3 +26,11 @@ Sample Input:
 Sample Output:
 3713081631934410656
 """
+
+n = int(raw_input())
+
+integer_list = map(int, raw_input().split())
+
+t = tuple(integer_list)
+
+

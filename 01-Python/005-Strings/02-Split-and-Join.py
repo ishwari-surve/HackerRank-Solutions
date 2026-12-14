@@ -3,3 +3,8 @@
 Problem: String Split and Join
 Platform: HackerRank
 Domain: Python - Strings
+
+Problem Statement:
+You are given a string. Split the string
+on a space delimiter and join the words
+using a hyphen.

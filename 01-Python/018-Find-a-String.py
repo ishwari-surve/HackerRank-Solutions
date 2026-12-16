@@ -24,7 +24,7 @@ CDC
 
 Sample Output:
 2
-"""
+""" 
 
 def count_substring(string, sub_string):
     length = len(string)

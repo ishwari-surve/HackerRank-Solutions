@@ -22,3 +22,19 @@ abracadabra
 Sample Output:
 abrackdabra
 """
+def mutate_string(string, position, character):
+    partone = string[:position]
+    parttwo = character
+    partthree = string[position + 1:]
+
+    result = partone + parttwo + partthree
+
+    return result
+
+
+if __name__ == '__main__':
+    s = input()
+    i, c = input().split()
+    s_new = mutate_string(s, int(i), c)
+    print(s_new)
+

@@ -22,6 +22,7 @@ abracadabra
 Sample Output:
 abrackdabra
 """
+
 def mutate_string(string, position, character):
     partone = string[:position]
     parttwo = character

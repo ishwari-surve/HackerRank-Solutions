@@ -1,5 +1,5 @@
 """
-Problem: Find the Runner-Up Score!
+Problem: Find the Runner-Up Score! 
 Platform: HackerRank
 Domain: Python - Basic Data Types
 

@@ -1,3 +1,4 @@
+
 """
 Problem: String Formatting
 Platform: HackerRank

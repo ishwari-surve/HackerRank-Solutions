@@ -47,3 +47,31 @@ e-d-c-b-a-b-c-d-e
 ------e-d-e------
 --------e--------
 """
+
+
+def print_rangoli(size):
+    alphabet = "abcdefghijklmnopqrstuvwxyz"
+    width = 4 * size - 3
+    lines = []
+
+    for i in range(2 * size - 1):
+        level = min(i, 2 * size - 2 - i)
+
+        letters = []
+
+        for j in range(level + 1):
+            letters.append(alphabet[size - 1 - j])
+
+        for j in range(level - 1, -1, -1):
+            letters.append(alphabet[size - 1 - j])
+
+        pattern = "-".join(letters)
+        lines.append(pattern.center(width, "-"))
+
+    print("\n".join(lines))
+
+
+if __name__ == '__main__':
+    n = int(input())
+    print_rangoli(n)
+

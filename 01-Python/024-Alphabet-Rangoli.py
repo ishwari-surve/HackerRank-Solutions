@@ -1,4 +1,3 @@
-
 """
 Problem: Alphabet Rangoli
 Platform: HackerRank

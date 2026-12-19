@@ -17,3 +17,23 @@ Both players can make substrings using the letters of S.
 
 A player gets 1 point for every occurrence of
 their substring in the original string.
+
+Your task is to determine the winner and their score.
+
+Input Format:
+A single line containing the string S.
+The string contains only uppercase English letters.
+
+Constraints:
+0 < len(S) <= 10^6
+
+Output Format:
+Print the winner's name and score, separated by a space.
+If both players have the same score, print Draw.
+
+Sample Input:
+BANANA
+
+Sample Output:
+Stuart 12
+"""

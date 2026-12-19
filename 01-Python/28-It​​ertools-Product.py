@@ -1,4 +1,3 @@
-
 """
 Problem: itertools.product()
 Platform: HackerRank

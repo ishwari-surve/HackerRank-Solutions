@@ -38,7 +38,6 @@ Sample Output:
 Stuart 12
 """
 
-
 def minion_game(string):
     kevin = 0
     stuart = 0

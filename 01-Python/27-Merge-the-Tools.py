@@ -1,4 +1,3 @@
-
 """
 Problem: Merge the Tools!
 Platform: HackerRank

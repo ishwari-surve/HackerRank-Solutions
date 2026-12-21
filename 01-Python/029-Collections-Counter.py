@@ -47,3 +47,23 @@ Sample Input:
 Sample Output:
 200
 """
+from collections import Counter
+
+x = int(input())
+
+shoes = list(map(int,input().split()))
+
+count = Counter(shoes)
+
+n = int(input())
+
+total = 0
+
+for i in range(n):
+    size, price = map(int, input().split())
+
+    if count[size] > 0:
+        total = total + price
+        count[size] = count[size] - 1
+
+print(total)

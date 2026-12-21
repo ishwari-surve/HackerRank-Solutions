@@ -1,4 +1,3 @@
-
 """
 Problem: itertools.permutations()
 Platform: HackerRank

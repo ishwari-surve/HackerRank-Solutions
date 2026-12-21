@@ -1,3 +1,4 @@
+
 """
 Problem: itertools.permutations()
 Platform: HackerRank
@@ -39,3 +40,12 @@ KA
 KC
 KH
 """
+
+from itertools import permutations
+
+S, k = input().split()
+
+result = permutations(sorted(S),int(k))
+
+for i in result:
+    print("".join(i))

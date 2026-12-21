@@ -1,4 +1,3 @@
-
 """
 Problem: Polar Coordinates
 Platform: HackerRank

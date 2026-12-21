@@ -47,7 +47,7 @@ Sample Input:
 Sample Output:
 200
 """
-from collections import Counter
+from collections import Counter 
 
 x = int(input())
 

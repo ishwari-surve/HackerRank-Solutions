@@ -30,3 +30,11 @@ Concepts Used:
 - User Input
 - Built-in Functions
 """
+
+import calendar
+
+month,day,year = map(int,input().split())
+
+result =  calendar.weekday(year,month,day)
+
+print(calendar.day_name[result].upper())

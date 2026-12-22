@@ -30,7 +30,6 @@ Concepts Used:
 - User Input
 - Built-in Functions
 """
-
 import calendar
 
 month,day,year = map(int,input().split())

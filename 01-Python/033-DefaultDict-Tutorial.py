@@ -52,3 +52,21 @@ Concepts Used:
 - For loops
 - Conditional statements
 """
+
+from collections import defaultdict
+
+n,m = map(int,input().split())
+
+a = defaultdict(list)
+
+for i in range(n):
+    word = input()
+    a [word].append(i + 1)
+    
+for i in range(m):
+    word = input()
+    
+    if word in a:
+        print(*a[word])
+    else:
+        print(-1)

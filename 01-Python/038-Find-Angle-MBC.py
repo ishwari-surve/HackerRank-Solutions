@@ -45,3 +45,14 @@ Concepts Used:
 - Rounding
 - Mathematical Operations
 """
+
+import math
+
+AB = int(input())
+BC = int(input())
+
+angle = math.atan(AB / BC)
+
+angle = math.degrees(angle)
+
+print(round(angle), chr(176), sep='')

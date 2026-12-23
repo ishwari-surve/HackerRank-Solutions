@@ -1,4 +1,3 @@
-
 """
 Problem: Time Delta
 Platform: HackerRank

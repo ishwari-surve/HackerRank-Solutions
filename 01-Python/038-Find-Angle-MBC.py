@@ -1,5 +1,17 @@
 
 """
+A
+          |\
+          | \
+          |  \
+          |   \
+          |    M
+          |   / \
+      90° |  /   \
+          | /     \
+          B--------C
+           ∠MBC
+           
 Problem: Find Angle MBC
 Platform: HackerRank
 Domain: Python - Math

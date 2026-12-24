@@ -42,3 +42,14 @@ Concepts Used:
 - Sorting
 - For Loop
 """
+
+m = int(input())
+M = set(map(int, input().split()))
+
+n = int(input())
+N = set(map(int, input().split()))
+
+result = M ^ N
+
+for num in sorted(result):
+    print(num)

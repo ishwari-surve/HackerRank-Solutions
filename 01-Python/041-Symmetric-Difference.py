@@ -1,4 +1,3 @@
-
 """
 Problem: Symmetric Difference
 Platform: HackerRank

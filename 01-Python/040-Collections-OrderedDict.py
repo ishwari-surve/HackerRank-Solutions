@@ -1,4 +1,3 @@
-
 """
 Problem: Collections.OrderedDict()
 Platform: HackerRank

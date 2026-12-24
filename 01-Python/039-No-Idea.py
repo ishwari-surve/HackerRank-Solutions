@@ -18,3 +18,29 @@ For every integer in the array:
 
 Calculate and print the final happiness.
 
+Input Format:
+The first line contains two integers n and m.
+The second line contains n integers representing the array.
+The third line contains m integers representing set A.
+The fourth line contains m integers representing set B.
+
+Output Format:
+Print the final happiness as a single integer.
+
+Sample Input:
+3 2
+1 5 3
+3 1
+5 7
+
+Sample Output:
+1
+
+Concepts Used:
+- Python Sets
+- Lists
+- For Loop
+- If-Elif Statements
+- Membership Operator (in)
+- Basic Arithmetic Operations
+"""

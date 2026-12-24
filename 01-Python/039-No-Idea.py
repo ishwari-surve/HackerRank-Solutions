@@ -1,4 +1,3 @@
-
 """
 Problem: No Idea!
 Platform: HackerRank

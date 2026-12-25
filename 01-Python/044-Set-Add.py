@@ -1,4 +1,3 @@
-
 """
 Problem 44: Set .add()
 
@@ -28,7 +27,6 @@ Output Format:
 Print the total number of distinct countries.
 
 Sample Input:
-
 7
 UK
 China
@@ -39,7 +37,6 @@ UK
 France
 
 Sample Output:
-
 5
 
 Explanation:
@@ -50,7 +47,6 @@ appear more than once.
 Therefore, the total number of distinct countries is 5.
 
 Concepts Used:
-
 - Python Sets
 - set()
 - add()
@@ -58,6 +54,7 @@ Concepts Used:
 - Loops
 - Removing Duplicate Values
 """
+
 n = int(input())
 
 countries = set()

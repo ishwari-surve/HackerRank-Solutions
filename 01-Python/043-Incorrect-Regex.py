@@ -50,3 +50,20 @@ try-except
 
 Exception Handling
 """
+
+import re
+
+t = int(input())
+
+for i in range(t):
+    s = input()
+
+    try:
+        if re.search(r'(?<!\\)[*+?]\+', s):
+            print(False)
+        else:
+            re.compile(s)
+            print(True)
+
+    except Exception:
+        print(False)

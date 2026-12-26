@@ -54,3 +54,15 @@ Concepts Used:
 - Loops
 - join()
 """
+
+from itertools import combinations_with_replacement
+
+s, k = input().split()
+
+s = sorted(s)  
+k = int(k)
+
+result = combinations_with_replacement(s, k)
+
+for i in result:
+    print("".join(i)) 

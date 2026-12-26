@@ -18,3 +18,39 @@ combination.
 The combinations must be printed in
 lexicographical (alphabetical) order.
 
+Input Format:
+
+A single line containing the string S and integer k,
+separated by a space.
+
+Output Format:
+
+Print all possible combinations with replacement
+on separate lines.
+
+Sample Input:
+
+HACK 2
+
+Sample Output:
+
+AA
+AC
+AH
+AK
+CC
+CH
+CK
+HH
+HK
+KK
+
+Concepts Used:
+
+- Python Itertools
+- combinations_with_replacement()
+- sorted()
+- String
+- Loops
+- join()
+"""

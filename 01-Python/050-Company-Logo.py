@@ -50,3 +50,15 @@ Both `a` and `c` occur 2 times, so `a` is printed before `c` because it comes ea
 
 **Note:** The string `S` has at least 3 distinct characters.
 """
+
+from collections import Counter
+
+if __name__ == '__main__':
+    s = input()
+
+    count = Counter(s)
+
+    result = sorted(count.items(), key=lambda x: (-x[1], x[0]))
+
+    for char, frequency in result[:3]:
+        print(char, frequency)

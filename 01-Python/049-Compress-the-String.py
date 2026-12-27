@@ -32,17 +32,6 @@ A single line of output consisting of the modified string.
 (1, 1) (3, 2) (1, 3) (2, 1)
 ```
 
-## Explanation
-
-First, the character `1` occurs only once. It is replaced by `(1, 1)`.
-
-Then, the character `2` occurs three times consecutively. It is replaced by `(3, 2)`.
-
-Next, the character `3` occurs once. It is replaced by `(1, 3)`.
-
-Finally, the character `1` occurs twice consecutively. It is replaced by `(2, 1)`.
-
-Note: There is a single space within each compression and between the compressions.
 """
 
 from itertools import groupby

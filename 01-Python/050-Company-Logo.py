@@ -41,15 +41,7 @@ b 3
 a 2
 c 2
 ```
-
-## Explanation 0
-
-Here, `b` occurs 3 times. It is printed first.
-
-Both `a` and `c` occur 2 times, so `a` is printed before `c` because it comes earlier in the alphabet.
-
-**Note:** The string `S` has at least 3 distinct characters.
-"""
+ """
 
 from collections import Counter
 

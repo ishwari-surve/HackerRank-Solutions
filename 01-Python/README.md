@@ -1,88 +1,114 @@
-# Python HackerRank Solutions
 
-This repository contains my solutions to Python programming challenges from HackerRank. The objective is to strengthen Python fundamentals, improve problem-solving skills, and develop logical thinking through consistent coding practice.
+# Python – HackerRank Solutions
 
-## Repository Structure
+This folder contains my solutions to Python programming challenges from **HackerRank**. I am solving these problems sequentially to improve my Python programming skills, logical thinking, problem-solving ability, and understanding of Python concepts.
 
-Solutions are organized sequentially using numbered Python files to make navigation easier.
+## 📌 Topics Covered
 
-## 1. Introduction
+- Introduction to Python
+- Basic Data Types
+- Strings
+- Lists and Tuples
+- Sets
+- Mathematics
+- Itertools
+- Collections
+- Date and Time
+- Errors and Exceptions
 
-| No. | Challenge | Solution |
-|---|---|---|
-| 001 | Hello World | [View Solution](001-Say-Hello-World.py) |
-| 002 | If-Else | [View Solution](002-Python-If-Else.py) |
-| 003 | Arithmetic Operators | [View Solution](003-Arithmetic-Operators.py) |
-| 004 | Python Division | [View Solution](004-Python-Division.py) |
-| 005 | Print Function | [View Solution](005-Print-Numbers-Without-Spaces.py) |
-| 006 | Python Loops | [View Solution](006-Loops.py) |
-| 007 | Write a Function | [View Solution](007-Write-a-Function.py) |
+## 📂 Problem List
 
-## 2. Basic Data Types
+| No. | Problem Name | Concepts |
+|---:|---|---|
+| 001 | Say Hello, World! | Basic Output |
+| 002 | Python If-Else | Conditional Statements |
+| 003 | Arithmetic Operators | Arithmetic Operations |
+| 004 | Python Division | Division Operators |
+| 005 | Print Numbers Without Spaces | Print Function |
+| 006 | Loops | For Loop |
+| 007 | Write a Function | Functions |
+| 008 | List Comprehensions | List Comprehension |
+| 009 | Find Runner-Up Score | Lists, Sorting |
+| 010 | Nested Lists | Nested Lists |
+| 011 | Finding the Percentage | Dictionaries, Average |
+| 012 | List Operations | List Methods |
+| 013 | Tuples and Hashing | Tuples, Hashing |
+| 014 | Swap Case | String Methods |
+| 015 | Split and Join | String Methods |
+| 016 | What's Your Name? | String Formatting |
+| 017 | Mutations | String Slicing |
+| 018 | Find a String | String Methods |
+| 019 | String Validators | String Validation |
+| 020 | Text Alignment | String Formatting |
+| 021 | Text Wrap | Text Wrapping |
+| 022 | Designer Door Mat | String Formatting, Loops |
+| 023 | String Formatting | Number Formatting |
+| 024 | Alphabet Rangoli | Loops, String Formatting |
+| 025 | Capitalize! | String Methods |
+| 026 | The Minion Game | String Logic |
+| 027 | Merge the Tools! | Strings, Loops |
+| 028 | itertools.product() | Itertools |
+| 029 | Collections.Counter() | Collections, Counter |
+| 030 | itertools.permutations() | Itertools |
+| 031 | Polar Coordinates | Mathematics, Complex Numbers |
+| 032 | Introduction to Sets | Sets |
+| 033 | DefaultDict Tutorial | Collections, defaultdict |
+| 034 | Calendar Module | Date and Time |
+| 035 | Exceptions | Exception Handling |
+| 036 | Collections.namedtuple() | Collections, namedtuple |
+| 037 | Time Delta | Date and Time |
+| 038 | Find Angle MBC | Mathematics, Trigonometry |
+| 039 | No Idea! | Sets |
+| 040 | Collections.OrderedDict() | Collections, OrderedDict |
+| 041 | Set .symmetric_difference() Operation | Sets |
+| 042 | itertools.combinations() | Itertools |
+| 043 | Incorrect Regex | Regular Expressions |
+| 044 | Set .add() | Sets |
+| 045 | itertools.combinations_with_replacement() | Itertools |
+| 046 | Word Order | Dictionaries |
+| 047 | Set .discard(), .remove() & .pop() | Sets |
+| 048 | Collections.deque() | Collections, Deque |
+| 049 | Compress the String! | Itertools, groupby() |
+| 050 | Company Logo | Collections, Counter, Sorting |
 
-| No. | Challenge | Solution |
-|---|---|---|
-| 008 | List Comprehensions | [View Solution](008-List-Comprehensions.py) |
-| 009 | Find the Runner-Up Score | [View Solution](009-Find-Runner-Up-Score.py) |
-| 010 | Nested Lists | [View Solution](010-Nested-Lists.py) |
-| 011 | Finding the Percentage | [View Solution](011-Finding-the-Percentage.py) |
-| 012 | Lists | [View Solution](012-List-Operations.py) |
-| 013 | Tuples | [View Solution](013-Tuples-and-Hashing.py) |
+## 🛠️ Technologies Used
 
-## 3. Strings
+- **Language:** Python 3
+- **Platform:** HackerRank
+- **IDE:** Visual Studio Code
+- **Version Control:** Git and GitHub
 
-| No. | Challenge | Solution |
-|---|---|---|
-| 014 | Swap Case | [View Solution](014-Swap-Case.py) |
-| 015 | String Split and Join | [View Solution](015-Split-and-Join.py) |
-| 016 | What's Your Name? | [View Solution](016-Whats-Your-Name.py) |
-| 017 | Mutations | [View Solution](017-Mutations.py) |
-| 018 | Find a String | [View Solution](018-Find-a-String.py) |
+## 📁 Folder Structure
 
-## Concepts Covered
+```text
+01-Python/
+│
+├── 001-Say-Hello-World.py
+├── 002-Python-If-Else.py
+├── 003-Arithmetic-Operators.py
+├── 004-Python-Division.py
+├── 005-Print-Numbers-Without-Spaces.py
+├── ...
+├── 048-Collections-Deque.py
+├── 049-Compress-the-String.py
+├── 050-Company-Logo.py
+│
+└── README.md
+```
 
-### Python Fundamentals
-- Variables and Data Types
-- Input and Output
-- Conditional Statements
-- Loops
-- Arithmetic Operators
+## 🎯 Learning Goals
 
-### Data Structures
-- Lists
-- Tuples
-- Nested Lists
-- List Comprehensions
-- Dictionaries
+- Understand Python fundamentals and built-in functions.
+- Learn Python modules, methods, and libraries.
+- Improve logical thinking and problem-solving skills.
+- Practise writing clean and readable code.
+- Solve coding challenges consistently.
+- Maintain and track coding progress using GitHub.
 
-### String Manipulation
-- String Indexing
-- String Slicing
-- String Methods
-- String Traversal
-- Substring Searching
-- String Mutability and Immutability
+## 📈 Progress
 
-### Problem-Solving Techniques
-- Logical Thinking
-- Iteration
-- Conditional Checking
-- Sorting
-- Searching
-- Basic Algorithmic Thinking
+- **Total Problems Completed:** 50
+- **Platform:** HackerRank
+- **Language:** Python 3
 
-## Learning Objectives
-
-- Strengthen Python programming fundamentals.
-- Understand built-in Python functions and methods.
-- Practice different data structures and their operations.
-- Improve logical thinking and problem-solving abilities.
-- Develop consistent coding practice through HackerRank challenges.
-
-## Platform
-
-**HackerRank:** [Python Practice](https://www.hackerrank.com/domains/python)
-
----
-
-This repository is continuously updated as I solve more Python programming challenges.
+*Continuously learning, practising, and improving my Python programming skills.*

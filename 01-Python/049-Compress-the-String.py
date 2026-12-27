@@ -1,4 +1,3 @@
-
 """
 # 49. Compress the String!
 
@@ -45,3 +44,15 @@ Finally, the character `1` occurs twice consecutively. It is replaced by `(2, 1)
 
 Note: There is a single space within each compression and between the compressions.
 """
+
+from itertools import groupby
+
+s = input()
+
+result = []
+
+for key, group in groupby(s):
+    count = len(list(group))
+    result.append((count, int(key)))
+
+print(*result)

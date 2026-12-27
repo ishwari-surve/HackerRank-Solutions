@@ -44,20 +44,6 @@ popleft
 ```text
 1 2
 ```
-
-## Explanation
-
-Initially, the deque is empty.
-
-1. `append 1` → `[1]`
-2. `append 2` → `[1, 2]`
-3. `append 3` → `[1, 2, 3]`
-4. `appendleft 4` → `[4, 1, 2, 3]`
-5. `pop` → `[4, 1, 2]`
-6. `popleft` → `[1, 2]`
-
-Final deque: `[1, 2]`
-
 """
 
 from collections import deque

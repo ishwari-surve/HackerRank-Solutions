@@ -55,7 +55,6 @@ For each test case, output a single line containing either `Yes` or `No`.
 3
 1 3 2
 
-
 ## Sample Output
 Yes
 No

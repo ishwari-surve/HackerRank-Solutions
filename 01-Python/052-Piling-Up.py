@@ -57,11 +57,9 @@ For each test case, output a single line containing either `Yes` or `No`.
 
 
 ## Sample Output
-
-```text
 Yes
 No
-```
+
 """
 
 from collections import deque

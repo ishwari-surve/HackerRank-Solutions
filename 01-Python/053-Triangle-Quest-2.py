@@ -41,7 +41,6 @@ Print the palindromic triangle of size `N` as explained above.
 5
 
 ## Sample Output
-
 1
 121
 12321

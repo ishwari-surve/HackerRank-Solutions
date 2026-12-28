@@ -66,3 +66,32 @@ Yes
 No
 ```
 """
+
+from collections import deque
+
+t = int(input())
+
+for i in range(t):
+    n = int(input())
+    blocks = deque(map(int, input().split()))
+
+    top = float('inf')
+    possible = True
+
+    while blocks:
+
+        if blocks[0] >= blocks[-1]:
+            current = blocks.popleft()
+        else:
+            current = blocks.pop()
+
+        if current > top:
+            possible = False
+            break
+
+        top = current
+
+    if possible:
+        print("Yes")
+    else:
+        print("No")

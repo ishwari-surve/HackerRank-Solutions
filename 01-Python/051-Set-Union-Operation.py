@@ -40,3 +40,14 @@ Output the total number of students who have at least one subscription.
 13
 ```
 """
+
+a = int(input())
+union_A = set(map(int, input().split()))
+
+b = int(input())
+union_B = set(map(int, input().split()))
+
+result = union_A.union(union_B)
+
+print(len(result)) 
+

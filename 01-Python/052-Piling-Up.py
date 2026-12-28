@@ -49,14 +49,12 @@ For each test case, there are 2 lines:
 For each test case, output a single line containing either `Yes` or `No`.
 
 ## Sample Input
-
-```text
 2
 6
 4 3 2 1 3 4
 3
 1 3 2
-```
+
 
 ## Sample Output
 

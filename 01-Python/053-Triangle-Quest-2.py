@@ -40,10 +40,7 @@ A single line of input containing the integer `N`.
 Print the palindromic triangle of size `N` as explained above.
 
 ## Sample Input
-
-```text
 5
-```
 
 ## Sample Output
 

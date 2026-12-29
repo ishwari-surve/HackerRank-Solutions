@@ -32,5 +32,15 @@ Output the total number of students who have subscriptions to both English and F
 
 ## Sample Output
 5
-
 """
+
+n = int(input())
+
+a = set(map(int, input().split()))
+
+N = int(input())
+b = set(map(int, input().split()))
+
+common = a.intersection(b)
+
+print(len(common))

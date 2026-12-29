@@ -35,10 +35,24 @@ Output a single line consisting of the probability that at least one of the `K` 
 a a c d
 2
 
-
 ## Sample Output
-
-```text id="9z3k1v"
 0.8333
-```
+
 """
+from itertools import combinations
+
+n = int(input())
+letters = input().split()
+k = int(input())
+
+result = list(combinations(letters, k))
+
+count = 0
+
+for i in result:
+    if 'a' in i:
+        count += 1
+
+probability = count / len(result)
+
+print(round(probability, 4))

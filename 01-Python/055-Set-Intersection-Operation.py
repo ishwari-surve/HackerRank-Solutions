@@ -34,7 +34,6 @@ Output the total number of students who have subscriptions to both English and F
 5
 
 """
-
 n = int(input())
 
 a = set(map(int, input().split()))

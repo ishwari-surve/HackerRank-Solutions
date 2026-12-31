@@ -42,3 +42,25 @@ Output a single integer denoting the value `Smax`.
 ## Sample Output
 206
 """
+
+from itertools import product
+
+k, m = map(int, input().split())
+
+lists = []
+
+for i in range(k):
+    values = list(map(int, input().split()))
+    lists.append(values[1:])
+
+results = []
+
+for combination in product(*lists):
+    total = 0
+
+    for num in combination:
+        total = total + num ** 2
+
+    results.append(total % m)
+
+print(max(results))

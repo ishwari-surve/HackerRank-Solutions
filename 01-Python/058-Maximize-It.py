@@ -42,5 +42,4 @@ Output a single integer denoting the value `Smax`.
 
 ## Sample Output
 206
-
 """

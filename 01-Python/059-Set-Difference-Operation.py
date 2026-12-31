@@ -26,17 +26,12 @@ Your task is to find the total number of students who have subscribed to only En
 Output the total number of students who are subscribed to the English newspaper only.
 
 ## Sample Input
-
-```text id="92h7qk"
 9
 1 2 3 4 5 6 7 8 9
 9
 10 1 2 3 11 21 55 6 8
-```
 
 ## Sample Output
-
-```text id="z4g9yk"
 4
-```
+
 """

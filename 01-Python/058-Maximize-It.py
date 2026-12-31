@@ -7,10 +7,6 @@ You are given a function `f(X) = X²`. You are also given `K` lists. The `iᵗʰ
 
 You have to pick one element from each list so that the value from the equation below is maximized:
 
-\[
-S = (f(X_1) + f(X_2) + \cdots + f(X_K)) \% M
-\]
-
 `Xᵢ` denotes the element picked from the `iᵗʰ` list. Find the maximized value `Smax` obtained.
 
 `%` denotes the modulo operator.

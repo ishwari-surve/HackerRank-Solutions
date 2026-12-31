@@ -1,4 +1,3 @@
-
 """
 # 57. Power - Mod Power
 

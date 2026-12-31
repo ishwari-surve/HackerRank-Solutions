@@ -39,12 +39,4 @@ Output the total number of students who are subscribed to the English newspaper 
 ```text id="z4g9yk"
 4
 ```
-
-## Explanation
-
-The roll numbers of students who only have English newspaper subscriptions are:
-
-`4, 5, 7 and 9`.
-
-Hence, the total is **4 students**.
 """

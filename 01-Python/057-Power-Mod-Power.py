@@ -2,7 +2,6 @@
 # 57. Power - Mod Power
 
 ## Problem Statement
-
 So far, we have only heard of Python's powers. Now, we will witness them!
 
 Powers or exponents in Python can be calculated using the built-in power function.

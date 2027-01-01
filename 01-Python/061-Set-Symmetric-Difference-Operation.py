@@ -33,3 +33,13 @@ Output the total number of students who have subscriptions to the English or the
 ## Sample Output
 8
 """
+
+n = int(input())
+english = set(map(int, input().split()))
+
+b = int(input())
+french = set(map(int, input().split()))
+
+result = english.symmetric_difference(french)
+
+print(len(result))

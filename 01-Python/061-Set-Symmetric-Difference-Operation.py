@@ -25,25 +25,11 @@ Your task is to find the total number of students who have subscribed to either 
 Output the total number of students who have subscriptions to the English or the French newspaper, but not both.
 
 ## Sample Input
-
-```text id="p6k2mz"
 9
 1 2 3 4 5 6 7 8 9
 9
 10 1 2 3 11 21 55 6 8
-```
 
 ## Sample Output
-
-```text id="r8w3vn"
 8
-```
-
-## Explanation
-
-The roll numbers of students who have subscriptions to English or French newspapers, but not both, are:
-
-`4, 5, 7, 9, 10, 11, 21 and 55`.
-
-Hence, the total is **8 students**.
 """

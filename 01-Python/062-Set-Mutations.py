@@ -51,8 +51,6 @@ Your task is to execute those operations and print the sum of elements from set 
 Output the sum of elements in set `A`.
 
 ## Sample Input
-
-```text id="k5v2n8"
 16
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 24 52
 4
@@ -64,14 +62,7 @@ symmetric_difference_update 5
 22 7 35 62 58
 difference_update 7
 11 22 35 55 58 62 66
-```
 
 ## Sample Output
-
-```text id="w9x3m2"
 38
-```
-
-
-
 """

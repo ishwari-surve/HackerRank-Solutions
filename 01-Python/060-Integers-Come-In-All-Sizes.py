@@ -39,5 +39,11 @@ Print the result of `aᵇ + cᵈ` on one line.
 
 ## Sample Output
 47101944909608608369201743232
-
 """
+
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+print(a ** b + c ** d)

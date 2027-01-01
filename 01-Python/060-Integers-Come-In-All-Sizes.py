@@ -31,8 +31,6 @@ Integers `a`, `b`, `c`, and `d` are given on four separate lines, respectively.
 Print the result of `aᵇ + cᵈ` on one line.
 
 ## Sample Input
-
-```text id="q8m1x4"
 9
 29
 7
@@ -40,10 +38,6 @@ Print the result of `aᵇ + cᵈ` on one line.
 ```
 
 ## Sample Output
-
-```text id="v3n6k2"
 47101944909608608369201743232
-```
 
-**Note:** This result is bigger than `2⁶³ − 1`. Hence, it won't fit in the `long long` integer of C++ or a 64-bit integer.
 """

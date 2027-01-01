@@ -72,24 +72,6 @@ difference_update 7
 38
 ```
 
-## Explanation
 
-After the first operation (`intersection_update` operation), we get:
-
-`A = {1, 2, 3, 4, 5, 6, 7, 8, 9, 11}`
-
-After the second operation (`update` operation), we get:
-
-`A = {1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 55, 66}`
-
-After the third operation (`symmetric_difference_update` operation), we get:
-
-`A = {1, 2, 3, 4, 5, 6, 8, 9, 11, 22, 35, 55, 58, 62, 66}`
-
-After the fourth operation (`difference_update` operation), we get:
-
-`A = {1, 2, 3, 4, 5, 6, 8, 9}`
-
-The sum of elements in set `A` after these operations is **38**.
 
 """

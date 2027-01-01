@@ -10,7 +10,6 @@ As we know, the result of `aᵇ` grows really fast with increasing `b`.
 Let's do some calculations on very large integers.
 
 ## Task
-
 Read four numbers, `a`, `b`, `c`, and `d`, and print the result of:
 
 `aᵇ + cᵈ`

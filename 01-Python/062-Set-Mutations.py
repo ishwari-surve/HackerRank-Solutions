@@ -7,7 +7,7 @@ We have seen the applications of union, intersection, difference and symmetric d
 
 We can use the following operations to create mutations to a set:
 
-### 1. update() or |=
+### 1. update() or |= 
 
 Update the set by adding elements from an iterable or another set.
 

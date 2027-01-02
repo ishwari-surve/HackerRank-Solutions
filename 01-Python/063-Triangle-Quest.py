@@ -32,3 +32,6 @@ APPROACH:
 10**i // 9 gives 1, 11, 111, 1111 ...
 Multiply it by i to repeat the digit i, i times.
 """
+
+for i in range(1, int(input())):
+    print(i * (10**i // 9))

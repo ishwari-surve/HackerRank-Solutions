@@ -46,8 +46,4 @@ False
 APPROACH:
 Read each test case, build set A and set B, and use
 issubset() to check that every element of A is in B.
-
-TIME COMPLEXITY  : O(A + B) per test case
-SPACE COMPLEXITY : O(A + B)
-========================================================
 """

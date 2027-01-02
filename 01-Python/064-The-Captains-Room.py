@@ -30,3 +30,16 @@ APPROACH:
 sum(list) = K * F + C and sum(set) = F + C, so
 C = (K * sum(set) - sum(list)) / (K - 1).
 """
+
+k = int(input())
+
+rooms = list(map(int,input().split()))
+
+unique = set(rooms)
+
+sum_unique = sum(unique)
+sum_all = sum(rooms)
+
+captain = (k * sum_unique - sum_all) // (k - 1)
+
+print(captain)

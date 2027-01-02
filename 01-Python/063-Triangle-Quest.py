@@ -31,8 +31,4 @@ SAMPLE OUTPUT:
 APPROACH:
 10**i // 9 gives 1, 11, 111, 1111 ...
 Multiply it by i to repeat the digit i, i times.
-
-TIME COMPLEXITY  : O(N)
-SPACE COMPLEXITY : O(1)
-========================================================
 """

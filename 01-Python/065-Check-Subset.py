@@ -4,7 +4,7 @@
 Platform       : HackerRank
 Problem        : Check Subset
 Category       : Python - Sets
-Difficulty     : Easy
+Difficulty     : Easy 
 Language       : Python 3
 
 PROBLEM STATEMENT:

@@ -65,6 +65,7 @@ difference_update 7
 
 ## Sample Output
 38
+
 """
 
 n = int(input())
